@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "244664246833",
+    "project_id": "parky-aa751",
+    "storage_bucket": "parky-aa751.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244664246833:android:df931e542cde48cbf0eb10",
+        "android_client_info": {
+          "package_name": "com.example.dash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcMt9sVo9zzNCDesNFA55qUQLw_pVqzVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244664246833:android:7734755585281e51f0eb10",
+        "android_client_info": {
+          "package_name": "com.example.parky_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcMt9sVo9zzNCDesNFA55qUQLw_pVqzVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
