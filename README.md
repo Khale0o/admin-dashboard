@@ -1,16 +1,13 @@
-# dash
+# Smart Parking · Operations dashboard
 
-A new Flutter project.
+Flutter dashboard for parking staff. Operators can review parking availability, reservations and payments, move between user and QR management screens, and inspect IoT controls and analytics.
 
-## Getting Started
+## Architecture
 
-This project is a starting point for a Flutter application.
+- [Features](lib/features) separates the dashboard, bookings, parking status, users, payments, analytics and device views.
+- [Routing](lib/core/routing) defines the admin destinations.
+- The project uses Firebase Authentication, Cloud Firestore and fl_chart.
 
-A few resources to get you started if this is your first Flutter project:
+## Development
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Install Flutter with Dart 3.10.4 or a compatible newer Dart 3 SDK. Run `flutter pub get`. Configure your own Firebase test project and access rules before running `flutter run`. Use test data and simulated devices for local development.
