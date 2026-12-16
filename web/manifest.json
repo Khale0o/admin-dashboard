@@ -1,11 +1,11 @@
 {
-    "name": "dash",
+    "name": "Smart Parking | Operations",
     "short_name": "dash",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "A parking operations dashboard for monitoring availability, managing bookings and reviewing payments.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
